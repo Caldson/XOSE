@@ -8,12 +8,6 @@
   "icon": "icon.png",
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Programming Languages", "Other"],
-  "activationEvents": [
-    "onLanguage:xose",
-    "onCommand:xose.openHex",
-    "onCommand:xose.decodeFile",
-    "onCommand:xose.encodeFile"
-  ],
   "main": "./src/extension.js",
   "contributes": {
     "languages": [
